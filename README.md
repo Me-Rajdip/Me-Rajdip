@@ -12,7 +12,7 @@
 <a href="https://medium.com/@rajdipbera2002"><img src="https://img.shields.io/badge/Medium-03070B?style=for-the-badge&logo=medium&logoColor=00FF9C" /></a>
 <a href="https://me-rajdip.github.io/My-Profile/"><img src="https://img.shields.io/badge/Portfolio-03070B?style=for-the-badge&logo=googlechrome&logoColor=00FF9C" /></a>
 <a href="mailto:rajdipbera2002@gmail.com"><img src="https://img.shields.io/badge/Email-03070B?style=for-the-badge&logo=gmail&logoColor=00FF9C" /></a>
-<img src="https://komarev.com/ghpvc/?username=me-rajdip&label=Profile+views&color=00cc7a&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Me-Rajdip&label=Profile+views&color=00cc7a&style=for-the-badge" />
 
 </div>
 
